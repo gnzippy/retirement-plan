@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-04 21:20 SGT",
+  "timestamp": "2026-12-05 03:14 SGT",
   "signals": [
-    "\ud83d\udfe2 VOO: BELOW SMA200 \u2014 STRONG BUY\nPrice $669.27 is 0.6% below 200-day MA ($673.14)",
+    "\ud83d\udfe2 VOO: BELOW SMA200 \u2014 STRONG BUY\nPrice $669.37 is 0.6% below 200-day MA ($673.14)",
     "\ud83d\udfe2 VUG: BELOW SMA200 \u2014 STRONG BUY\nPrice $80.46 is 4.5% below 200-day MA ($84.27)",
     "\ud83d\udfe9 VUG: BELOW SMA300 \u2014 MAXIMUM BUY\nPrice $80.46 is 3.0% below 300-day MA ($82.96). Generational entry.",
     "\ud83d\udfe1 VUG: 13.1% PULLBACK \u2014 ADD POSITION\nPrice $80.46 is 13.1% off 2-year ATH ($92.64)",
@@ -39,10 +39,10 @@
       "name": "Vanguard S&P 500 ETF",
       "type": "ETF",
       "pe_sector": 21,
-      "price": 669.27,
+      "price": 669.37,
       "high52": 716.2,
-      "drawdown": 6.55,
-      "weekly_drop": 0.53,
+      "drawdown": 6.54,
+      "weekly_drop": 0.52,
       "rsi": 45.8,
       "sma200": 673.14,
       "sma300": 655.03,
